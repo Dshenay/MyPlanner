@@ -1,6 +1,6 @@
 // Opens the planner offline: newest page when online, saved copy when not.
-const CACHE = 'planner-v2';
-const FILES = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png',
+const CACHE = 'planner-v3';
+const FILES = ['./', 'manifest.webmanifest', 'icons/bow-192.png', 'icons/bow-180.png',
   'cloud.js', 'vendor/firebase-13.5.1.js'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
