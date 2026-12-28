@@ -1,0 +1,16 @@
+{
+  "name": "My life planner",
+  "short_name": "My planner",
+  "description": "Calendar, tasks, goals, habits, money, journal and prayer board in one place.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d3e6fa",
+  "theme_color": "#b9d6f5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
