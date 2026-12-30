@@ -9,8 +9,6 @@ self.addEventListener('activate', e => e.waitUntil(
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url), font = /^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
   if (e.request.method !== 'GET' || (u.origin !== location.origin && !font)) return;
-  // The backtester is its own app. Without this, opening it would replace the planner's saved copy.
-  if (u.href.startsWith(self.registration.scope + 'backtest/')) return;
   e.respondWith((async () => {
     const c = await caches.open(CACHE), key = e.request.mode === 'navigate' ? './' : e.request;
     const saved = await c.match(key);
