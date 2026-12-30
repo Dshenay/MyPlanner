@@ -10,3 +10,10 @@ A personal life planner: calendar, tasks, goals, habits, money, journal, vision 
 
 Entries are never stored in this repository. Without an account they stay in the browser on that
 device. With one, they are saved to the Firebase project and sync between devices.
+
+## Backtest
+
+`backtest/` is a separate app for testing forex and futures ideas on past prices, with a rule tester and
+a candle-by-candle replay. It shares nothing with the planner. Price files stay in the browser.
+`engine.js` does the calculations, `charts.js` draws, `app.js` is the screens. Check the calculations
+with `cd backtest && node --test`.
